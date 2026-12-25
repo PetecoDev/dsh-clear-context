@@ -1,0 +1,1 @@
+{"meta":{"title":"Clear conversation context","description":"Run /clear while the chat is idle. Previous conversation messages stop entering the model context, without a generated summary. The chat and its transcript remain intact. System instructions and available tools still use context."}}

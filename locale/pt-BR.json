@@ -1,0 +1,1 @@
+{"meta":{"title":"Limpar contexto da conversa","description":"Execute /clear quando o chat estiver ocioso. As mensagens anteriores deixam de entrar no contexto do modelo, sem gerar resumo. O chat e seu histórico visual são preservados. As instruções de sistema e as ferramentas continuam ocupando contexto."}}

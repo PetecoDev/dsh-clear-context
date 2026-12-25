@@ -1,0 +1,4 @@
+- insert:
+    - id: local-clear-context
+      name: '@local/dsh-clear-context'
+      config: {}
